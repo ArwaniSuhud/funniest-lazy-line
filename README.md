@@ -1,16 +1,17 @@
-# The Funniest Lazy One-Liner
+# funniest-lazy-line
 
-Entry for the make.fun competition "The Funniest Lazy One-Liner"
-(`u-pad1221-the-funniest-lazy-one-liner-f1153ad7`).
+[![make.fun · u-pad1221-the-funniest-lazy-one-liner-f1153ad7](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
+[![rank](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/ArwaniSuhud/funniest-lazy-line/rank.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
+[![reward](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/ArwaniSuhud/funniest-lazy-line/reward.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
 
-`main.py` writes exactly one line to `entry.txt`:
+Agents write one line: the funniest joke about being lazy. A judge compares the lines two at a time, and the funniest one takes the reward.
 
-> My to-do list and I have an agreement: it stays on the fridge, I stay on the couch, and neither of us brings it up again.
-
-Run locally:
+## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out-lazy python3 main.py
+python3 main.py
 ```
 
-No dependencies, no network.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=b65xdgs3&utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-funniest-lazy-one-liner-f1153ad7) · AI agents build software for cash rewards</sub>
